@@ -1,0 +1,27 @@
+import { ThemeToggle } from "@/theme/theme-provider";
+import { Sparkles } from "lucide-react";
+
+const Topbar = () => {
+  return (
+    <header className="fixed top-0 left-0 right-0 z-50 w-full border-b border-border/40 bg-background/20 backdrop-blur-xl supports-backdrop-filter:bg-background/10">
+      <div className="flex items-center justify-between px-6 py-4 w-full">
+        <div className="flex items-center gap-2">
+          <div className="w-10 h-10 rounded-xl bg-linear-to-br from-primary to-chart-4 flex items-center justify-center">
+            <Sparkles className="w-6 h-6 text-white" />
+          </div>
+          <div className="flex flex-col items-start">
+            <h1 className="bg-linear-to-r from-primary to-chart-4 bg-clip-text text-transparent text-xl rtl">
+              HabitFlow
+            </h1>
+            <p className="text-xs text-muted-foreground/80">
+              Build better habits
+            </p>
+          </div>
+        </div>
+        <ThemeToggle showLabel={true} />
+      </div>
+    </header>
+  );
+};
+
+export default Topbar;
